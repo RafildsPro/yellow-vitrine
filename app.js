@@ -215,8 +215,8 @@ function renderizar() {
   }
   empty.style.display = 'none';
 
-  // Modo Netflix: agrupa por categoria
-  const modoNetflix = filtroTipo === 'Todos' && filtroAtivo === 'Todos' && !filtroBusca && ordemAtiva === 'padrao';
+  // Modo Netflix: agrupa por categoria (desativado se window.MODO_FLAT estiver definido)
+  const modoNetflix = !window.MODO_FLAT && filtroTipo === 'Todos' && filtroAtivo === 'Todos' && !filtroBusca && ordemAtiva === 'padrao';
 
   if (modoNetflix) {
     CATEGORIAS.forEach(cat => {
