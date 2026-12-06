@@ -202,9 +202,10 @@ function renderizar() {
   grid.innerHTML = '';
 
   const filtrados = ordenar(todosProdutos.filter(p => {
+    const porBusca = !filtroBusca || p.nome.toLowerCase().includes(filtroBusca.toLowerCase());
+    if (window.FILTRO_FN) return window.FILTRO_FN(p) && porBusca;
     const porTipo = filtroTipo === 'Todos' || p.tipo === filtroTipo;
     const porEdicao = filtroAtivo === 'Todos' || p.edicao === filtroAtivo;
-    const porBusca = !filtroBusca || p.nome.toLowerCase().includes(filtroBusca.toLowerCase());
     return porTipo && porEdicao && porBusca;
   }));
 
