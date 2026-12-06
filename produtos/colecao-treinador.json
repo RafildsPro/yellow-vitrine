@@ -38,7 +38,7 @@
       "nome": "(PT-BR) Coleção Treinador Avançado - Megaevolução 6 - Reinado Delta",
       "edicao": "Reinado Delta",
       "lingua": "br",
-      "preco": 399,
+      "preco": 369,
       "imagem": "https://zltyrbwgyohgrbxmearz.supabase.co/storage/v1/object/public/product-photos/a0a5f31a-e619-4a5c-b26d-900da60aed05.jpg",
       "prevenda": false
     },
@@ -49,7 +49,7 @@
       "preco": 429,
       "imagem": "https://zltyrbwgyohgrbxmearz.supabase.co/storage/v1/object/public/product-photos/db906613-d7b1-47c3-ba27-518e533e3ae4.jpg",
       "prevenda": false,
-      "esgotado": true
+      "esgotado": false
     },
     {
       "ultimo": true,
@@ -82,7 +82,7 @@
       "nome": "(ING) Coleção Treinador Avançado - Megaevolução 3 - Equilíbrio Perfeito",
       "edicao": "Equilíbrio Perfeito",
       "lingua": "us",
-      "preco": 350,
+      "preco": 380,
       "imagem": "imagens/1772196443_7754.jpg",
       "ultimo": true
     },
