@@ -119,6 +119,42 @@
       "novidade": false,
       "nome": "(PT-BR) Baralho Pré Construído - Baralho Batalha de Celebração de 30 Anos - Espeon ex",
       "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 199,
+      "imagem": "imagens/1785331545_9767-1-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Caixa - Celebração de 30 Anos - Coleção Sylveon ex",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 199,
+      "imagem": "imagens/1785331528_4089.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Caixa - Celebração de 30 Anos - Coleção Greninja ex",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 129,
+      "imagem": "imagens/1785330795_2869-2-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Caixa - Celebração de 30 Anos - Coleção com Pôster",
+      "prevenda": false
     }
   ]
 }
