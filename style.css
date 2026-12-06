@@ -1500,6 +1500,42 @@ footer {
   white-space: nowrap;
 }
 
+/* Link PokeGBA no nav */
+.nav-pokegba {
+  white-space: nowrap;
+  color: #ffcb05 !important;
+  font-weight: 800 !important;
+}
+.nav-pokegba.active,
+.nav-pokegba:hover {
+  background: rgba(255,203,5,0.12);
+  border-radius: 8px;
+}
+
+/* Hero PokeGBA */
+.hero-pokegba .hero-glow {
+  background: radial-gradient(ellipse at 50% 60%, rgba(255,203,5,0.32) 0%, transparent 68%);
+}
+.pokegba-parceria-label {
+  display: inline-block;
+  background: rgba(255,203,5,0.15);
+  border: 1px solid rgba(255,203,5,0.5);
+  color: #ffcb05;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+.pokegba-sub {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  margin: 6px 0 20px;
+  max-width: 480px;
+}
+
 .footer-grupo {
   font-size: 0.8rem;
   color: rgba(255,255,255,0.5);

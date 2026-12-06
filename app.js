@@ -63,6 +63,9 @@ async function carregarProdutos() {
     return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
   });
 
+  if (window.FILTRO_EDICAO) {
+    filtroAtivo = window.FILTRO_EDICAO;
+  }
   popularFiltro();
   renderizar();
 }
