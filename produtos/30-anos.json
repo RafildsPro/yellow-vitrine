@@ -1,1 +1,124 @@
-{ "items": [] }
+{
+  "items": [
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 599,
+      "imagem": "imagens/1785329612_39-1-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Coleção Treinador Avançado - Celebração de 30 Anos",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 119,
+      "imagem": "imagens/1785330156_7216-1-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Blister Triplo - Celebração de 30 Anos",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 219,
+      "imagem": "imagens/1785333981_3230-3-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Combo de Pacotes - Celebração de 30 Anos",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 249,
+      "imagem": "imagens/1785330443_9860-1-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Kit Colecionável - Celebração de 30 Anos - Coleção com Fichário",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 329,
+      "imagem": "imagens/1792695144_5271-2-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Box Coleção Premium - Celebração de 30 Anos - Ditto",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 299,
+      "imagem": "imagens/1792693361_6740-2-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Kit Colecionável - Celebração de 30 Anos - Coleção com Miniatura - Mew",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 299,
+      "imagem": "imagens/1792694434_6292-2-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Kit Colecionável - Celebração de 30 Anos - Coleção com Miniatura - Mewtwo",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 89,
+      "imagem": "imagens/1793388043_9564.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Mini Lata - Celebração de 30 Anos",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 116,
+      "imagem": "imagens/1789390798_6634-1-.jpg",
+      "novidade": false,
+      "nome": " (PT-BR) Baralho Pré Construído - Baralho Batalha de Celebração de 30 Anos - Umbreon ex",
+      "prevenda": false
+    },
+    {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "30 anos",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 116,
+      "imagem": "imagens/1789390849_2571-2-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Baralho Pré Construído - Baralho Batalha de Celebração de 30 Anos - Espeon ex",
+      "prevenda": false
+    }
+  ]
+}
