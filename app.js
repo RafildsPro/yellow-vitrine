@@ -5,7 +5,7 @@ let todosProdutos = [];
 let filtroAtivo = 'Todos';
 let filtroTipo = 'Todos';
 let filtroBusca = new URLSearchParams(window.location.search).get('q') || '';
-let ordemAtiva = 'padrao';
+let ordemAtiva = window.ORDEM_PADRAO || 'padrao';
 
 const COR_TIPO = {
   'Caixa de Booster':          '#e63946',

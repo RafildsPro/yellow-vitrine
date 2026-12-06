@@ -72,8 +72,8 @@
       </div>
       <div class="hero-content">
         <div class="pokegba-parceria-label">PokeGBA × Yellow Duck TCG</div>
-        <h1>Reinado Delta</h1>
-        <p class="pokegba-sub">Produtos originais e lacrados da coleção Reinado Delta. Consulte e compre pelo WhatsApp.</p>
+        <h1>PokeGBA</h1>
+        <p class="pokegba-sub">Produtos selecionados para você jogador do PokeGba</p>
         <div class="hero-trust">
           <div class="hero-trust-item">🔒 Originais e Lacrados</div>
           <div class="hero-trust-item">📦 Envio p/ todo o Brasil</div>
@@ -93,7 +93,7 @@
         </select>
         <select id="filtro-ordem">
           <option value="padrao">Ordenar por</option>
-          <option value="menor">Menor Preço</option>
+          <option value="menor" selected>Menor Preço</option>
           <option value="maior">Maior Preço</option>
           <option value="az">A → Z</option>
         </select>
@@ -104,7 +104,7 @@
     <section class="grid-produtos" id="grid"></section>
 
     <div class="empty-state" id="empty" style="display:none;">
-      <p>Nenhum produto de Reinado Delta encontrado. 😢</p>
+      <p>Nenhum produto encontrado. 😢</p>
     </div>
 
   </main>
@@ -146,6 +146,7 @@
   <script>
     window.FILTRO_FN = p => p.edicao === 'Reinado Delta' || p.tipo === 'Single';
     window.MODO_FLAT = true;
+    window.ORDEM_PADRAO = 'menor';
   </script>
   <script src="lightbox.js"></script>
   <script src="app.js"></script>
