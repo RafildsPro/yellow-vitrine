@@ -86,24 +86,6 @@
       "novidade": false
     },
     {
-      "nome": "(PT-BR) Box Coleção - Escarlate e Violeta - Bellibolt Ex da Kissera",
-      "lingua": "br",
-      "preco": 129,
-      "imagem": "imagens/1744899513_7567.jpg",
-      "edicao": "Box",
-      "esgotado": false,
-      "ultimo": true
-    },
-    {
-      "nome": "(PT-BR) Box Coleção de Torneios Lílian",
-      "lingua": "br",
-      "preco": 129,
-      "imagem": "imagens/1745503208_6290.jpg",
-      "edicao": "Box",
-      "ultimo": false,
-      "esgotado": true
-    },
-    {
       "lingua": "us",
       "edicao": "Fogo Fantasmagórico",
       "ultimo": false,
