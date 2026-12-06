@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "lingua": "br",
+      "raridade": false,
+      "edicao": "Reinado Delta",
+      "ultimo": false,
+      "esgotado": false,
+      "preco": 12,
+      "imagem": "imagens/1791377051_9608-1-.jpg",
+      "novidade": false,
+      "nome": "(PT-BR) Blister Unitário - Megaevolução 6 - Reinado Delta",
+      "prevenda": false
+    },
+    {
       "ultimo": false,
       "novidade": false,
       "prevenda": false,
