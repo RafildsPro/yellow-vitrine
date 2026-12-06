@@ -6,7 +6,7 @@
       "edicao": "30 anos",
       "ultimo": false,
       "esgotado": false,
-      "preco": 599,
+      "preco": 579,
       "imagem": "imagens/1785329612_39-1-.jpg",
       "novidade": false,
       "nome": "(PT-BR) Coleção Treinador Avançado - Celebração de 30 Anos",
@@ -22,7 +22,7 @@
       "imagem": "imagens/1785330156_7216-1-.jpg",
       "novidade": false,
       "nome": "(PT-BR) Blister Triplo - Celebração de 30 Anos",
-      "prevenda": false
+      "prevenda": true
     },
     {
       "lingua": "br",
@@ -94,7 +94,7 @@
       "imagem": "imagens/1793388043_9564.jpg",
       "novidade": false,
       "nome": "(PT-BR) Mini Lata - Celebração de 30 Anos",
-      "prevenda": false
+      "prevenda": true
     },
     {
       "lingua": "br",
