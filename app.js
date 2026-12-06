@@ -17,6 +17,7 @@ const COR_TIPO = {
   'Combo de Pacotes':          '#e76f51',
   'Mini Tin':                  '#606c38',
   'Lorcana':                   '#d6336c',
+  '30 Anos':                   '#ffcb05',
   'Outros':                    '#888',
 };
 
@@ -30,6 +31,7 @@ const CATEGORIAS = [
   { arquivo: 'produtos/combo.json',            tipo: 'Combo de Pacotes' },
   { arquivo: 'produtos/mini-tin.json',          tipo: 'Mini Tin' },
   { arquivo: 'produtos/lorcana.json',           tipo: 'Lorcana' },
+  { arquivo: 'produtos/30-anos.json',           tipo: '30 Anos' },
   { arquivo: 'produtos/outros.json',            tipo: 'Outros' },
 ];
 

@@ -79,7 +79,7 @@
   </div>
   <script>
     (async () => {
-      const cats = ['caixa-booster','blister-triplo','blister-quadruplo','colecao-treinador','box','single','combo','mini-tin','lorcana','outros'];
+      const cats = ['caixa-booster','blister-triplo','blister-quadruplo','colecao-treinador','box','single','combo','mini-tin','lorcana','30-anos','outros'];
 
       const [nomesPreVenda, nomesRaridade] = [[], []];
       await Promise.all(cats.map(async c => {
@@ -195,6 +195,7 @@
           <option value="Combo de Pacotes">Combo de Pacotes</option>
           <option value="Mini Tin">Mini Tin</option>
           <option value="Lorcana">Lorcana</option>
+          <option value="30 Anos">30 Anos</option>
           <option value="Outros">Outros</option>
         </select>
         <select id="filtro-select">
