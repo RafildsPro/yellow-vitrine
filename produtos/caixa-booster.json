@@ -41,7 +41,8 @@
       "preco": 399,
       "imagem": "imagens/1772645882_1793.jpg",
       "prevenda": false,
-      "ultimo": true
+      "ultimo": false,
+      "esgotado": true
     },
     {
       "nome": "(PT-BR) Caixa de Booster - Megaevolução 2 - Fogo Fantasmagórico",
