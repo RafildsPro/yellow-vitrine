@@ -57,7 +57,7 @@
       "nome": "(PT-BR) Caixa de Booster - Megaevolução 1 - Megaevolução",
       "edicao": "Megaevolução",
       "lingua": "br",
-      "preco": 399,
+      "preco": 439,
       "imagem": "imagens/1754664859_1806.jpg",
       "prevenda": false,
       "ultimo": false
@@ -123,17 +123,6 @@
     },
     {
       "lingua": "br",
-      "edicao": "Obsidiana em Chamas",
-      "ultimo": false,
-      "esgotado": true,
-      "preco": 899,
-      "imagem": "imagens/1729859081_2650.jpg",
-      "novidade": false,
-      "nome": "(PT-BR) Caixa de Booster - Escarlate e Violeta 3 - Obsidiana em Chamas",
-      "prevenda": false
-    },
-    {
-      "lingua": "br",
       "edicao": "Estrelas Radiantes",
       "ultimo": true,
       "esgotado": false,
@@ -150,17 +139,8 @@
       "nome": "(PT-BR) Caixa de Booster - Sol e Lua 1",
       "edicao": "Sol e Lua",
       "lingua": "br",
-      "preco": 1999,
+      "preco": 4500,
       "imagem": "imagens/1587133780_448.jpg"
-    },
-    {
-      "nome": "(CHN) Caixa de Booster - GEM Pack Vol.3",
-      "edicao": "Gem Pack",
-      "lingua": "cn",
-      "preco": 649,
-      "imagem": "imagens/1756995701_3375.jpg",
-      "prevenda": false,
-      "esgotado": true
     }
   ]
 }
