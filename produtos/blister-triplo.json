@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "nome": "(PT-BR) Blister Triplo Megaevolução 6 - Reinado Delta - Spritzee",
+      "nome": "(PT-BR) Blister Triplo Megaevolução 6 - Reinado Delta",
       "edicao": "Reinado Delta",
       "lingua": "br",
       "preco": 36,
@@ -71,14 +71,16 @@
       "preco": 59,
       "imagem": "imagens/1738164597_5550.jpg",
       "prevenda": false,
-      "ultimo": false
+      "ultimo": false,
+      "esgotado": true
     },
     {
       "nome": "(PT-BR) Blister Triplo Escarlate e Violeta 7 - Coroa Estelar ",
       "edicao": "Coroa Estelar",
       "lingua": "br",
       "preco": 89,
-      "imagem": "https://zltyrbwgyohgrbxmearz.supabase.co/storage/v1/object/public/product-photos/3c576b7a-cb02-46ee-a376-9c3358395443.jpg"
+      "imagem": "https://zltyrbwgyohgrbxmearz.supabase.co/storage/v1/object/public/product-photos/3c576b7a-cb02-46ee-a376-9c3358395443.jpg",
+      "esgotado": true
     },
     {
       "lingua": "br",
@@ -87,7 +89,7 @@
       "esgotado": true,
       "preco": 199,
       "imagem": "imagens/1672258063_4667.jpg",
-      "novidade": true,
+      "novidade": false,
       "nome": "(PT-BR) Blister Triplo Espada e Escudo 13 - Realeza Absoluta",
       "prevenda": false
     }
