@@ -54,7 +54,8 @@
       "edicao": "Rivais Predestinados",
       "lingua": "br",
       "preco": 80,
-      "imagem": "imagens/1748372872_5117.jpg"
+      "imagem": "imagens/1748372872_5117.jpg",
+      "esgotado": true
     },
     {
       "ultimo": false,
@@ -63,7 +64,8 @@
       "edicao": "Evoluções Prismáticas",
       "lingua": "br",
       "preco": 69,
-      "imagem": "imagens/1736773854_6067.jpg"
+      "imagem": "imagens/1736773854_6067.jpg",
+      "esgotado": true
     }
   ]
 }
